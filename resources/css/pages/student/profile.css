@@ -83,3 +83,12 @@
 
 .student-profile-page__application { min-width: 0; }
 .student-profile-page__unavailable { display: flex; flex-direction: column; gap: 10px; padding: 24px; min-height: 170px; border-radius: 24px; background: #f6f6f6; color: #333; }
+
+/* Portfolio visual polish: student profile */
+.student-profile-page__title { color: #1b344d; letter-spacing: -.03em; }
+.student-profile-page__bookmarks { background: #193954; border-radius: 999px; min-height: 46px; box-shadow: 0 8px 18px rgba(25,57,84,.12); }
+.student-profile-page__bookmarks:hover { background: #285d7b; }
+.student-profile-page__bookmarks:focus-visible { outline: 3px solid #328dba; outline-offset: 3px; }
+.student-profile-page__unavailable { background: #f4f8fb; color: #435569; border: 1px solid #e0e9f1; }
+.student-profile-page__application-grid { gap: 20px; }
+@media(max-width:650px) { .student-profile-page { width: calc(100% - 28px); padding-top: 28px; } }
