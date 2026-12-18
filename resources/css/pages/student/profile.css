@@ -92,3 +92,13 @@
 .student-profile-page__unavailable { background: #f4f8fb; color: #435569; border: 1px solid #e0e9f1; }
 .student-profile-page__application-grid { gap: 20px; }
 @media(max-width:650px) { .student-profile-page { width: calc(100% - 28px); padding-top: 28px; } }
+
+/* Application status is visible without opening the vacancy. */
+.student-profile-page__application { position: relative; }
+.student-profile-page__status-row { position: relative; z-index: 1; display: flex; justify-content: flex-end; margin-bottom: 10px; }
+.student-profile-page__status { display: inline-flex; align-items: center; gap: 9px; min-height: 34px; padding: 6px 14px; border-radius: 999px; border: 1px solid transparent; font: 800 13px/1.25 'Nunito Sans',sans-serif; }
+.student-profile-page__status-dot { width: 8px; height: 8px; flex-shrink: 0; border-radius: 50%; background: currentColor; }
+.student-profile-page__status--pending { color: #80530c; background: #fff5d8; border-color: #f5df9b; }
+.student-profile-page__status--accepted { color: #14623d; background: #e1f7e9; border-color: #b4e6c5; }
+.student-profile-page__status--rejected { color: #92363b; background: #ffebed; border-color: #f2c3c8; }
+@media(max-width:560px) { .student-profile-page__status-row { margin-bottom: 8px; } }
