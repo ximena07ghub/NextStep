@@ -309,3 +309,11 @@
     }
 
 }
+
+/* Portfolio visual polish: company applications */
+.company-applications { width: min(1100px,calc(100% - 40px)); max-width: none; gap: clamp(28px,4vw,55px); }
+.company-applications__title { color: #1b344d; letter-spacing: -.035em; font-size: clamp(32px,4vw,48px); }
+.company-applications__filter-trigger { background: #fff; border: 1px solid #dce7f0; box-shadow: 0 8px 22px rgba(28,52,78,.07); color: #28435a; }
+.company-applications__filter-menu { border: 1px solid #e2eaf1; box-shadow: 0 14px 30px rgba(28,52,78,.12); }
+.company-applications__filter-trigger:focus-visible,.company-applications__filter-option:focus-visible { outline: 3px solid #328dba; outline-offset: 3px; }
+@media(max-width:760px) { .company-applications { width: calc(100% - 28px); max-width: none; } }
