@@ -690,3 +690,11 @@
 @media (prefers-reduced-motion: reduce) {
   .landing-hero__image.reveal-on-scroll { opacity: 1; transform: none; }
 }
+
+/* Scroll-linked illustration: preserve fade-in while moving with scroll. */
+.landing-hero__image.reveal-on-scroll { transform: translateY(calc(36px + var(--hero-scroll-y, 0px))) scale(.97); will-change: transform, opacity; }
+.landing-hero__image.reveal-on-scroll.is-visible { transform: translateY(var(--hero-scroll-y, 0px)) scale(1); }
+@media (prefers-reduced-motion: reduce) {
+  .landing-hero__image.reveal-on-scroll,
+  .landing-hero__image.reveal-on-scroll.is-visible { transform: none; opacity: 1; will-change: auto; }
+}
