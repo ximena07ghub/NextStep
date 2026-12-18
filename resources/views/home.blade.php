@@ -197,55 +197,9 @@
                 </div>
 
 
-                <div class="landing-contact__info reveal-on-scroll">
-
-                    <div class="landing-contact__info-item">
-                        <h3>Oficina</h3>
-
-                        <p>
-                            Pedro de Alba S/N, Niños Héroes, Ciudad Universitaria,
-                            66455 San Nicolás de los Garza, N.L.
-                        </p>
-                    </div>
-
-
-                    <div class="landing-contact__info-item">
-                        <h3>Soporte</h3>
-
-                        <p>
-                            nextstep2026@gmail.com
-                            <br>
-                            +528183294000
-                        </p>
-                    </div>
-
-
-                    <div class="landing-contact__info-item">
-                        <h3>Horario de oficina</h3>
-
-                        <p>
-                            Lunes - Viernes
-                            <br>
-                            9 am - 9 pm
-                        </p>
-                    </div>
-
-
-                    <div class="landing-contact__info-item">
-                        <h3>
-                            Horario de atención al
-                            <br>
-                            cliente
-                        </h3>
-
-                        <p>
-                            Lunes - Viernes
-                            <br>
-                            9 am - 6 pm
-                        </p>
-                    </div>
-
-                </div>
+                <a class="landing-contact__cta reveal-on-scroll" href="mailto:nextstep2026@gmail.com">
+                    Escríbenos por correo
+                </a>
 
             </div>
 
