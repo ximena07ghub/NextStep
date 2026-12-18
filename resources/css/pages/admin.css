@@ -75,3 +75,24 @@
 .admin-reports__summary .admin-stat strong { font-size:clamp(22px,3vw,34px); }
 @media(max-width:900px) { .admin-reports__summary { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:520px) { .admin-reports__summary { grid-template-columns:1fr 1fr; } .admin-reports__tabs { gap:6px; } .admin-reports__tab { font-size:12px; padding:8px 10px; } }
+
+/* Portfolio visual polish: administrative workspace */
+.admin-layout { background: #f8fafc; color: #1d3048; }
+.admin-header { background: #fff; min-height: 78px; box-shadow: 0 3px 18px rgba(28,52,78,.06); }
+.admin-sidebar { background: linear-gradient(160deg,#d6fff0,#8ce8cc); border-radius: 0 32px 32px 0; box-shadow: 0 12px 28px rgba(35,105,81,.08); }
+.admin-sidebar a { min-height: 44px; padding: 11px 12px; transition: background .2s ease, transform .2s ease; }
+.admin-sidebar a:hover { background: rgba(255,255,255,.65); transform: translateX(2px); }
+.admin-main h1 { color: #1b344d; font-size: clamp(29px,3.5vw,40px); letter-spacing: -.03em; }
+.admin-stat { border: 1px solid rgba(42,65,85,.06); box-shadow: 0 10px 26px rgba(28,52,78,.07); }
+.admin-button { min-height: 44px; border-radius: 12px; transition: background .2s ease, box-shadow .2s ease; }
+.admin-button:hover { box-shadow: 0 6px 16px rgba(28,52,78,.10); }
+.admin-toolbar input:focus-visible,.admin-toolbar select:focus-visible,.admin-form input:focus-visible,.admin-form select:focus-visible,.admin-form textarea:focus-visible,.admin-button:focus-visible,.admin-sidebar a:focus-visible { outline: 3px solid #328dba; outline-offset: 2px; }
+@media(max-width:700px) {
+ .admin-header { padding: 18px 5%; flex-wrap: wrap; }
+ .admin-shell { display: block; }
+ .admin-navigation { padding-top: 0; }
+ .admin-sidebar { margin: 0; padding: 12px; border-radius: 0 0 20px 20px; flex-direction: row; flex-wrap: wrap; gap: 6px; }
+ .admin-sidebar a { flex: 1 1 125px; }
+ .admin-main { padding: 28px 16px 48px; }
+ .admin-summary { grid-template-columns: repeat(auto-fit,minmax(min(100%,190px),1fr)); }
+}
