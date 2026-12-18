@@ -536,3 +536,11 @@
     }
 
 }
+/* Portfolio visual polish: company profile */
+.company-profile__name { color: #1b344d; letter-spacing: -.035em; font-size: clamp(30px,4vw,48px); overflow-wrap: anywhere; }
+.company-profile__image { border-radius: 24px; box-shadow: 0 12px 28px rgba(28,52,78,.10); }
+.company-profile__image-overlay { border-radius: 24px; }
+.company-profile__field label { font-family: 'Nunito Sans',sans-serif; color: #344c64; }
+.company-profile__field input,.company-profile__select { min-height: 44px; height: auto; border-color: #cbd7e3; border-radius: 12px; }
+.company-profile__field input:focus-visible,.company-profile__select:focus-visible { outline: 3px solid #328dba; outline-offset: 2px; }
+@media(max-width:600px) { .company-profile__header { flex-wrap: wrap; } .company-profile__identity { min-width: 0; flex: 1 1 180px; } }
