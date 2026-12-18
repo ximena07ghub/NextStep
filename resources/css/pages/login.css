@@ -321,3 +321,16 @@
     font-size: 20px;
   }
 }
+/* Portfolio refinement: comfortable proportions and accessible form states */
+.login-page { background: linear-gradient(145deg, #f8fcff, #fff 60%); }
+.login-page__content { gap: clamp(28px, 5vw, 80px); }
+.login-page__image-wrapper { max-height: 760px; box-shadow: 0 22px 50px rgba(29,58,88,.10); }
+.login-page__title { color: #182b43; letter-spacing: -.035em; font-size: clamp(34px, 4vw, 48px); }
+.login-page__subtitle { color: #5c6c7c; line-height: 1.6; }
+.login-form__label { color: #41546a; font-size: 16px; font-weight: 700; }
+.login-form__input { min-height: 44px; border-bottom: 2px solid #cbd7e3; color: #182b43; }
+.login-form__input::placeholder { color: #8c9aaa; }
+.login-form__input:focus { border-bottom-color: #277eaa; }
+.login-form__button { min-height: 48px; height: auto; padding: 10px 26px; font-size: 18px; background: #193954; border-radius: 999px; }
+.login-page a:focus-visible, .login-page button:focus-visible, .login-page input:focus-visible { outline: 3px solid #348cbd; outline-offset: 3px; }
+@media (max-width: 900px) { .login-page__content { gap: 36px; } .login-page__image-wrapper { max-height: 330px; } }
